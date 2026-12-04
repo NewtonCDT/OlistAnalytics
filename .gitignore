@@ -1,0 +1,21 @@
+# Datos originales
+*.csv
+*.zip
+
+# Bases de datos
+*.db
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Configuracion
+.env
+.vscode/
+
+# Documentos y respaldos
+*.docx
+*.pdf
